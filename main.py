@@ -1,6 +1,6 @@
 """
 This is a setup class for solving the THM equations with contact between the fractures. 
-Fluid and temperature flow in the fractures is included in the model.
+Fluid and temperature flow in the fractures is included in the model.000
 
 The simulation is set up for four phases:
     I the system is allowed to reach equilibrium under the influence of the mechanical BCs.
